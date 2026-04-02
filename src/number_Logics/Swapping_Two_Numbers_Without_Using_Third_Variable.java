@@ -1,4 +1,4 @@
-package logics;
+package number_Logics;
 
 public class Swapping_Two_Numbers_Without_Using_Third_Variable {
 

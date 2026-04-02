@@ -9,8 +9,6 @@ public class Count_Frequency_of_Each_Character_In_String {
 
 		String str = "aabbcdd"; // a2 b2 c1 d2
 
-		// char[] arr = str.toCharArray();
-
 		Map<Character, Integer> map = new HashMap<>();
 
 		for (int i = 0; i < str.length(); i++) {

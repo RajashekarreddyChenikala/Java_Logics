@@ -1,4 +1,4 @@
-package logics;
+package number_Logics;
 
 public class Fibonacci_Series {
 
